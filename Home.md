@@ -5,7 +5,7 @@ https://www.edx.org/course/introduction-cloud-foundry-cloud-native-linuxfoundati
   
   Cloud Foundry Overview. self paced course on Cloud Foundry for developers
 
-  NOTES:
+  # NOTES:
   cf --version
   cf login     API endpoint> https://api.run.pivotal.io
   cf help restage or cf restage --help or cf help -a 
