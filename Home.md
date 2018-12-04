@@ -6,16 +6,17 @@ https://www.edx.org/course/introduction-cloud-foundry-cloud-native-linuxfoundati
   Cloud Foundry Overview. self paced course on Cloud Foundry for developers
 
   ##  NOTES:
-  cf --version
-  cf login     API endpoint> https://api.run.pivotal.io
-  cf help restage or cf restage --help or cf help -a 
-  cf push APP-NAME [-b BUILDPACK_NAME] [-c COMMAND] [-d DOMAIN] [-f MANIFEST_PATH] [--docker-image DOCKER_IMAGE] [-i NUM_INSTANCES] [-k DISK] [-m MEMORY] [--hostname HOST] [..]
-  start app_url --windows, curl app_url --linux,  open app-url --MAC
-  cf scale myApp -i 5
+  ### cf --version
+  ### cf login     API endpoint> https://api.run.pivotal.io
+  ### cf help restage or cf restage --help or cf help -a 
+  ### cf push APP-NAME [-b BUILDPACK_NAME] [-c COMMAND] [-d DOMAIN] [-f MANIFEST_PATH] [--docker-image DOCKER_IMAGE] [-i NUM_INSTANCES] [-k DISK] [-m MEMORY] [--hostname HOST] [..]
+  ### start app_url --windows, curl app_url --linux,  open app-url --MAC
+  ### cf scale myApp -i 5
 
-  cf push --no-start
-  cf set-env APP-NAME special_token NQ78rGiea6cs32wU8EELKv
-  cf start APP-NAME  or cf restage APP-NAME (when no code change)
+  ### cf push --no-start
+  ### cf set-env APP-NAME special_token NQ78rGiea6cs32wU8EELKv
+  ### cf start APP-NAME  or 
+  ### cf restage APP-NAME (when no code change)
 
   # view the results of the job
   cf logs worker-app --recent 
